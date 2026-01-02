@@ -77,10 +77,5 @@ venv.bak/
 Thumbs.db
 
 # Project specific
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.pdf
 output/
 results/
